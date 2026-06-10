@@ -1,12 +1,24 @@
 # Infrastructure as Code
 
-![Beginner](https://img.shields.io/badge/difficulty-beginner-22C55E) ![DevOps Engineering](https://img.shields.io/badge/course-DevOps%20Engineering-0056CE)
+![Beginner](https://img.shields.io/badge/difficulty-beginner-22C55E) ![DevOps Engineering](https://img.shields.io/badge/course-DevOps%20Engineering-0056CE) ![10 hours](https://img.shields.io/badge/estimated-10h-lightgrey)
 
-> **Square 1 AI** starter template for the **Infrastructure as Code** project.
+> **Square 1 AI** starter template — DevOps Engineering
+
+## Overview
+
+In this introductory project, you'll build a **Infrastructure as Code** using Terraform, AWS, CLI. Provision cloud infrastructure using Terraform with version control. This is a hands-on project where you'll write real code, solve real problems, and build something you can showcase in your portfolio.
+
+This project is part of the **DevOps Engineering** course, where you'll automate infrastructure, build CI/CD pipelines, and manage production systems at scale.
+
+## What You'll Learn
+
+- Define infrastructure as code with Terraform modules
+- Follow software engineering best practices: version control, documentation, testing
+- Write a comprehensive README with setup instructions, usage examples, and architecture overview
 
 ## Tech Stack
 
-`Terraform` `AWS` `CLI`
+`Terraform` `AWS` `CLI` 
 
 ## Requirements
 
@@ -15,6 +27,45 @@
 - [ ] Write README
 - [ ] Pass AI code review
 
+## Approach
+
+Break the project into small, testable pieces. Build the core functionality first — get the minimum viable version working before adding features. Test each component independently. Document your decisions and trade-offs as you go.
+
+## Milestones
+
+### 1. Setup & Planning
+Clone starter, set up environment, plan approach
+
+### 2. Core Implementation
+Build the main functionality
+
+### 3. Testing & Polish
+Add error handling, edge cases, tests
+
+### 4. Deploy & Document
+Deploy to GitHub, write docs, submit
+
+## Deliverables
+
+- Working application with all requirements implemented
+- Clean, well-documented source code on GitHub
+- README with setup instructions, screenshots, and usage guide
+
+## Tips & Guidance
+
+- Commit early and often — the AI reviewer can see your commit history and values incremental progress
+- Write your README as you build, not at the end — it helps clarify your thinking
+- The AI reviewer checks for: code quality, error handling, documentation, and whether all requirements are met
+
+## How You'll Be Evaluated
+
+The AI reviewer will analyse your actual source code and evaluate:
+
+- **Code quality**: clean, readable, well-structured code with proper naming conventions
+- **Completeness**: all requirements are implemented and functional
+- **Documentation**: README is comprehensive with setup instructions and usage examples
+- **Git history**: regular commits with meaningful messages showing progressive development
+
 ## Getting Started
 
 ```bash
@@ -22,25 +73,8 @@
 git clone https://github.com/nikhildesilva-squareai/starter-infrastructure-as-code.git
 cd starter-infrastructure-as-code
 
-# Build and run
-docker-compose up --build
+# Follow the project instructions
 ```
-
-## Project Structure
-
-```
-infrastructure-as-code/
-├── docker-compose.yml
-├── Dockerfile
-├── src/               # Application code
-├── config/            # Configuration files
-├── .gitignore
-└── README.md
-```
-
-## Estimated Time
-
-~10 hours
 
 ## Submission
 
@@ -48,6 +82,10 @@ infrastructure-as-code/
 2. Push your code to your own **public** GitHub repository
 3. Go to [Square 1 AI](https://square1-tutor.vercel.app/projects) and submit your repo URL
 4. Our AI will review your actual code and give you a score with line-level feedback
+
+## Career Relevance
+
+This project builds skills directly applicable to roles like: **DevOps Engineer, SRE, Platform Engineer**.
 
 ---
 
